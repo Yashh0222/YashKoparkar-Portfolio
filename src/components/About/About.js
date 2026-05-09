@@ -56,11 +56,9 @@ function About() {
               Professional <strong className="purple">Skillset </strong>
             </h1>
           </FadeIn>
-
           <FadeIn direction="up" delay={0.1}>
             <Techstack />
           </FadeIn>
-
           <FadeIn direction="up" delay={0.2}>
             <h1 className="project-heading">
               <strong className="purple">Tools</strong> I use
