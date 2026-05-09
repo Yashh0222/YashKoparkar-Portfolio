@@ -1,5 +1,11 @@
+body {
+  background-color: #0a1428;
+  min-height: 100vh;
+}
+
 .App {
-  text-align: center;
+  background-color: #0a1428;
+  min-height: 100vh;
 }
 
 .App-logo {

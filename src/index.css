@@ -7,8 +7,7 @@ body {
   font-family: "PT Mono", monospace !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-image: linear-gradient(to left, rgb(27 20 41), rgb(20 15 35));
-  /* padding-top: 70px; */
+  background-color: #0a1428;
 }
 
 @supports (-webkit-touch-callout: none) {
