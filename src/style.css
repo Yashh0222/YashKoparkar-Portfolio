@@ -564,6 +564,7 @@ background-color: var(--imp-text-color) !important;
   background: transparent !important;
   color: white !important;
 }
+}
 
 .education-section {
   position: relative !important;
@@ -577,6 +578,10 @@ background-color: var(--imp-text-color) !important;
   padding-top: 150px !important;
   padding-bottom: 50px !important;
   background: transparent !important;
+=======
+  background-image: var(--section-background-color) !important;
+  background-attachment: fixed !important;
+>>>>>>> origin/main
 }
 
 .project-card {
