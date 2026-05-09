@@ -338,7 +338,7 @@ background-color: var(--imp-text-color) !important;
   z-index: 1;
   background-image: var(--image-gradient);
   background-position: top center;
-  background-repeat: no-repeat;
+  background-attachment: fixed;
   padding-bottom: 30px !important;
   padding-top: 30px !important;
 }
@@ -348,8 +348,8 @@ background-color: var(--imp-text-color) !important;
   z-index: 1;
   width: 100%;
   background-image: var(--image-gradient);
+  background-attachment: fixed;
   background-repeat: no-repeat;
- 
 }
 
 
@@ -359,6 +359,7 @@ background-color: var(--imp-text-color) !important;
   padding-bottom: 40px !important;
   padding-top: 40px !important;
   background-image: var(--image-gradient);
+  background-attachment: fixed;
 }
 
 .home-about-description {
@@ -487,6 +488,7 @@ background-color: var(--imp-text-color) !important;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
   background-image: var(--section-background-color) !important;
+  background-attachment: fixed !important;
 }
 
 .project-card {
@@ -585,6 +587,7 @@ background-color: var(--imp-text-color) !important;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
   background-image: var(--section-background-color) !important;
+  background-attachment: fixed !important;
   color: white !important;
 }
 
@@ -661,6 +664,7 @@ background-color: var(--imp-text-color) !important;
   padding-top: 110px !important;
   padding-bottom: 30px !important;
   background-image: var(--section-background-color) !important;
+  background-attachment: fixed !important;
   color: white !important;
 }
 
