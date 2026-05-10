@@ -10,7 +10,6 @@ pdfjs.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/$
 function ResumeNew() {
   const [width, setWidth] = useState(1200);
   const [showPdf, setShowPdf] = useState(false);
-  const [pdfError, setPdfError] = useState(false);
 
   useEffect(() => {
     setWidth(window.innerWidth);
@@ -53,7 +52,6 @@ function ResumeNew() {
             ) : (
               <Document
                 file={pdf}
-                onLoadError={() => setPdfError(true)}
                 loading={
                   <div className="pdf-loading">
                     <Spinner animation="border" variant="primary" />
