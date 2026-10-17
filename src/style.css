@@ -585,6 +585,12 @@ background-color: var(--imp-text-color) !important;
   padding-left: 25px !important;
   padding-right: 25px !important;
   height: auto !important;
+  display: flex !important;
+}
+
+.project-card > div {
+  display: flex !important;
+  flex: 1 1 auto !important;
 }
 
 .project-card-view {
@@ -594,6 +600,29 @@ background-color: var(--imp-text-color) !important;
   opacity: 0.9 !important;
   transition: all 0.5s ease 0s !important;
   height: 100% !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.project-card-view .project-image {
+  width: 100% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+
+.project-card-view .card-body {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+}
+
+.project-card-view .card-body .card-text {
+  flex: 1 1 auto !important;
+}
+
+.project-card-actions {
+  margin-top: auto !important;
 }
 .project-card-view:hover {
   transform: scale(1.02) !important;

@@ -5,6 +5,8 @@ import Certifications from "./Certifications";
 import FadeIn from "../FadeIn";
 import wanderlustfinal from "../../Assets/Projects/wanderlustfinal.png";
 import Spotify from "../../Assets/Projects/Spotify.png";
+import SupportIQ from "../../Assets/Projects/SupportIQ.png";
+import GenResume from "../../Assets/Projects/GenResume.png";
 
 function Projects() {
   return (
@@ -43,6 +45,32 @@ function Projects() {
                   title="Spotify (Clone)"
                   description="A frontend-only implementation of a Spotify-inspired music streaming interface, featuring playlist views, navigation panels, and a responsive layout built with modern frontend technologies."
                   ghLink="https://github.com/Yashh0222/Spotify-Clone-"
+                />
+              </FadeIn>
+            </Col>
+
+            <Col md={4} className="project-card">
+              <FadeIn direction="left" delay={0.2}>
+                <ProjectCard
+                  imgPath={SupportIQ}
+                  isBlog={false}
+                  title="SupportIQ"
+                  description="An embeddable, multi-tenant AI support widget powered by agentic RAG: it self-grades retrieval, calls tools via MCP, and hands off to humans when unsure. Built with React, FastAPI, LangGraph, and ChromaDB."
+                  ghLink="https://github.com/Yashh0222/SupportIQ"
+                  demoLink="https://support-iq-yk.vercel.app/"
+                />
+              </FadeIn>
+            </Col>
+
+            <Col md={4} className="project-card">
+              <FadeIn direction="right" delay={0.3}>
+                <ProjectCard
+                  imgPath={GenResume}
+                  isBlog={false}
+                  title="GenResume"
+                  description="Upload a resume and job description, get a match score, tailored interview questions, skill-gap analysis, a day-wise prep plan, and a tailored resume PDF. Built with React, Express, MongoDB, and Groq structured outputs."
+                  ghLink="https://github.com/Yashh0222/Gen-Resume"
+                  demoLink="https://gen-resume.vercel.app/"
                 />
               </FadeIn>
             </Col>
